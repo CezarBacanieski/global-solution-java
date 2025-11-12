@@ -1,4 +1,4 @@
-package globalsolution.upskill_api;
+package globalsolution.upskillApi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
