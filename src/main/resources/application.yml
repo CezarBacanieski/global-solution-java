@@ -23,10 +23,15 @@ spring:
       mode: always
 
 springdoc:
-  swagger-ui:
-    path: /swagger-ui/index.html
-    enabled: true
   api-docs:
+    version: OPENAPI_3_0
     path: /v3/api-docs
     enabled: true
-  show-actuator: true
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    operationsSorter: method
+    tagsSorter: alpha
+  default-produces-media-type: application/json
+  default-consumes-media-type: application/json
+
